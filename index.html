@@ -102,7 +102,7 @@ const cells=Array.from({length:9},(_,i)=>{
  if(i%3===0)$('matrix').insertAdjacentHTML('beforeend','<span>'+row+'</span>')
  const el=document.createElement('input')
  Object.assign(el,{type:'number',min:-2048,max:2048,required:true,oninput:render})
- el.setAttribute('aria-label','Ingresso '+'RGB'[i%3]+' verso '+row)
+ el.setAttribute('aria-label','Input '+'RGB'[i%3]+' to output '+row)
  $('matrix').append(el);return el
 })
 const clip=x=>Math.max(0,Math.min(1,x))
